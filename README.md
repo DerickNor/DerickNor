@@ -44,3 +44,7 @@ struct DerickNorlan {
   <img src="https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
   <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
 </p>
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="// thanks for stopping by" width="100%" />
+</p>
