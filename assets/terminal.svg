@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" role="img" aria-label="Terminal: whoami — Derick Norlan, iOS developer and Apple Developer Academy alumni">
+  <style>
+    .mono { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
+    .prompt { fill: #a78bfa; }
+    .cmd { fill: #e6edf3; }
+    .out { fill: #8b949e; }
+    .hl { fill: #c9bbff; }
+    .title { font-family: "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; fill: #6e7681; }
+  </style>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#ff5ca8"/>
+    </linearGradient>
+    <clipPath id="win"><rect x="0.5" y="0.5" width="859" height="269" rx="12"/></clipPath>
+    <!-- typing masks: each command is revealed left to right -->
+    <clipPath id="c1"><rect x="46" y="58" height="24" width="0"><animate attributeName="width" from="0" to="56" begin="0.5s" dur="0.6s" fill="freeze" calcMode="discrete" values="0;9;18;27;36;45;56" keyTimes="0;0.17;0.33;0.5;0.67;0.83;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="46" y="114" height="24" width="0"><animate attributeName="width" from="0" to="120" begin="1.9s" dur="1s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="46" y="170" height="24" width="0"><animate attributeName="width" from="0" to="185" begin="3.6s" dur="1.3s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="0.5" y="0.5" width="859" height="269" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0" y="0" width="860" height="2.5" fill="url(#edge)" opacity="0.9" clip-path="url(#win)"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="22" r="6" fill="#febc2e"/>
+  <circle cx="64" cy="22" r="6" fill="#28c840"/>
+  <text x="430" y="26" text-anchor="middle" class="title">derick@portfolio: ~</text>
+  <line x1="0" y1="42" x2="860" y2="42" stroke="#21262d"/>
+
+  <!-- $ whoami -->
+  <text x="28" y="75" class="mono prompt">$</text>
+  <text x="46" y="75" class="mono cmd" clip-path="url(#c1)">whoami</text>
+  <text x="28" y="103" class="mono out" opacity="0">Derick Norlan · iOS developer · Apple Developer Academy alumni
+    <set attributeName="opacity" to="1" begin="1.3s"/></text>
+
+  <!-- $ cat stack.txt -->
+  <text x="28" y="131" class="mono prompt" opacity="0">$<set attributeName="opacity" to="1" begin="1.7s"/></text>
+  <text x="46" y="131" class="mono cmd" clip-path="url(#c2)">cat stack.txt</text>
+  <text x="28" y="159" class="mono hl" opacity="0">Swift · SwiftUI · UIKit · Flutter · Laravel · ESP32
+    <set attributeName="opacity" to="1" begin="3.0s"/></text>
+
+  <!-- $ ./explore (AI and IoT flags) -->
+  <text x="28" y="187" class="mono prompt" opacity="0">$<set attributeName="opacity" to="1" begin="3.4s"/></text>
+  <text x="46" y="187" class="mono cmd" clip-path="url(#c3)">./explore --ai --iot</text>
+  <text x="28" y="215" class="mono out" opacity="0"><tspan class="prompt">→</tspan> building apps that sense, learn, and respond
+    <set attributeName="opacity" to="1" begin="5.1s"/></text>
+
+  <!-- blinking cursor -->
+  <rect x="28" y="231" width="9" height="17" fill="#a78bfa" opacity="0">
+    <set attributeName="opacity" to="1" begin="5.4s"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="5.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
