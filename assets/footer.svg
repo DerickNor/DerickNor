@@ -468,5 +468,5 @@
   <text x="569.2" y="91.5" class="m" fill="#3d8bff" opacity="0">&lt;<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2389;0.2467" calcMode="discrete" dur="9.0s" repeatCount="indefinite"/></text>
   <text x="569.2" y="91.5" class="m" fill="#3d8bff" opacity="0">2<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2467;0.2544" calcMode="discrete" dur="9.0s" repeatCount="indefinite"/></text>
   <text x="569.2" y="91.5" class="m" fill="#e6edf3" opacity="0">y<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2544;0.8889" calcMode="discrete" dur="9.0s" repeatCount="indefinite"/></text>
-  <rect x="578.8" y="76.0" width="9" height="18" fill="#a78bfa" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0;0.2622;0.3178;0.3733;0.4289;0.4844;0.8889" calcMode="discrete" dur="9.0s" repeatCount="indefinite"/></rect>
+  <rect x="578.8" y="76.0" width="9" height="18" fill="#79c0ff" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0;0.2622;0.3178;0.3733;0.4289;0.4844;0.8889" calcMode="discrete" dur="9.0s" repeatCount="indefinite"/></rect>
 </svg>

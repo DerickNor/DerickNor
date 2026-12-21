@@ -76,7 +76,7 @@ for i, ch in enumerate(msg):
 # blinking cursor after the message
 cx = mx0 + len(msg) * cw - 2
 done = start + len(msg) * stagger + 3 * flash
-out.append(f'  <rect x="{cx:.1f}" y="{H/2 - 9}" width="9" height="18" fill="#a78bfa" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0;{done/CYCLE:.4f};{(done+0.5)/CYCLE:.4f};{(done+1)/CYCLE:.4f};{(done+1.5)/CYCLE:.4f};{(done+2)/CYCLE:.4f};{hold_until/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></rect>')
+out.append(f'  <rect x="{cx:.1f}" y="{H/2 - 9}" width="9" height="18" fill="#79c0ff" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0;{done/CYCLE:.4f};{(done+0.5)/CYCLE:.4f};{(done+1)/CYCLE:.4f};{(done+1.5)/CYCLE:.4f};{(done+2)/CYCLE:.4f};{hold_until/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></rect>')
 out.append("</svg>")
 open(sys.argv[1], "w").write("\n".join(out) + "\n")
 print("written", sys.argv[1])
