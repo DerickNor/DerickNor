@@ -64,12 +64,12 @@ for i, ch in enumerate(msg):
     if ch == " ":
         continue
     x = mx0 + i * cw
-    color = "#a78bfa" if i < 2 else "#e6edf3"
+    color = "#79c0ff" if i < 2 else "#e6edf3"
     t = start + i * stagger
     for k in range(3):
         a, b = t + k * flash, t + (k + 1) * flash
         g = esc(random.choice(GLYPHS))
-        out.append(f'  <text x="{x:.1f}" y="{H/2 + 6.5}" class="m" fill="#8b74ff" opacity="0">{g}<animate attributeName="opacity" values="0;1;0" keyTimes="0;{a/CYCLE:.4f};{b/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></text>')
+        out.append(f'  <text x="{x:.1f}" y="{H/2 + 6.5}" class="m" fill="#3d8bff" opacity="0">{g}<animate attributeName="opacity" values="0;1;0" keyTimes="0;{a/CYCLE:.4f};{b/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></text>')
     real = t + 3 * flash
     out.append(f'  <text x="{x:.1f}" y="{H/2 + 6.5}" class="m" fill="{color}" opacity="0">{esc(ch)}<animate attributeName="opacity" values="0;1;0" keyTimes="0;{real/CYCLE:.4f};{hold_until/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></text>')
 
