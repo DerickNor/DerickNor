@@ -42,7 +42,7 @@ for r in range(ROWS):
             # light travels down the column: each row lights up a little later
             dur = 2.6
             begin = (r * 0.18 + (c % 5) * 0.4) % dur
-            anim = f'<animate attributeName="fill" values="{color};#c9bbff;{color};{color}" keyTimes="0;0.08;0.3;1" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
+            anim = f'<animate attributeName="fill" values="{color};#a5d6ff;{color};{color}" keyTimes="0;0.08;0.3;1" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
         else:
             lo, hi = random.uniform(0.25, 0.5), random.uniform(0.7, 1)
             anim = f'<animate attributeName="opacity" values="{lo:.2f};{hi:.2f};{lo:.2f}" dur="{random.uniform(2, 5):.1f}s" begin="{random.uniform(0, 3):.1f}s" repeatCount="indefinite"/>'
