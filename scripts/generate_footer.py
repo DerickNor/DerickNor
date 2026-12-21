@@ -25,8 +25,8 @@ out.append('''  <style>
     </radialGradient>
     <mask id="vignette"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#3d8bff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3d8bff" stop-opacity="0"/>
     </radialGradient>
   </defs>''')
 
