@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270" role="img" aria-label="Terminal: whoami — Derick Norlan, iOS developer and Apple Developer Academy alumni">
   <style>
     .mono { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
-    .prompt { fill: #a78bfa; }
+    .prompt { fill: #79c0ff; }
     .cmd { fill: #e6edf3; }
     .out { fill: #8b949e; }
     .hl { fill: #c9bbff; }
@@ -47,7 +47,7 @@
     <set attributeName="opacity" to="1" begin="5.1s"/></text>
 
   <!-- blinking cursor -->
-  <rect x="28" y="231" width="9" height="17" fill="#a78bfa" opacity="0">
+  <rect x="28" y="231" width="9" height="17" fill="#79c0ff" opacity="0">
     <set attributeName="opacity" to="1" begin="5.4s"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="5.4s" repeatCount="indefinite"/>
   </rect>
