@@ -8,7 +8,7 @@ COLS, ROWS = W // CELL_W, 6
 X0 = (W - (COLS - 1) * CELL_W) / 2
 Y0 = (H - (ROWS - 1) * CELL_H) / 2 + 5
 GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*+=<>/{}[]"
-PALETTE = ["#2e2657", "#3b3170", "#4c3f93", "#6550c4", "#8b74ff", "#b9a8ff"]
+PALETTE = ["#14264d", "#1a3366", "#22448a", "#2f5fbf", "#3d8bff", "#9ec5ff"]
 CYCLE = 9.0  # seconds per loop of the message
 
 esc = lambda c: {"<": "&lt;", ">": "&gt;", "&": "&amp;"}.get(c, c)
