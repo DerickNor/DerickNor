@@ -8,7 +8,7 @@ COLS, ROWS = W // CELL_W, 6
 X0 = (W - (COLS - 1) * CELL_W) / 2
 Y0 = (H - (ROWS - 1) * CELL_H) / 2 + 5
 GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*+=<>/{}[]"
-PALETTE = ["#2e2657", "#3b3170", "#4c3f93", "#6550c4", "#8b74ff", "#b9a8ff"]
+PALETTE = ["#14264d", "#1a3366", "#22448a", "#2f5fbf", "#3d8bff", "#9ec5ff"]
 CYCLE = 9.0  # seconds per loop of the message
 
 esc = lambda c: {"<": "&lt;", ">": "&gt;", "&": "&amp;"}.get(c, c)
@@ -25,8 +25,8 @@ out.append('''  <style>
     </radialGradient>
     <mask id="vignette"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#3d8bff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3d8bff" stop-opacity="0"/>
     </radialGradient>
   </defs>''')
 
@@ -42,7 +42,7 @@ for r in range(ROWS):
             # light travels down the column: each row lights up a little later
             dur = 2.6
             begin = (r * 0.18 + (c % 5) * 0.4) % dur
-            anim = f'<animate attributeName="fill" values="{color};#c9bbff;{color};{color}" keyTimes="0;0.08;0.3;1" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
+            anim = f'<animate attributeName="fill" values="{color};#a5d6ff;{color};{color}" keyTimes="0;0.08;0.3;1" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
         else:
             lo, hi = random.uniform(0.25, 0.5), random.uniform(0.7, 1)
             anim = f'<animate attributeName="opacity" values="{lo:.2f};{hi:.2f};{lo:.2f}" dur="{random.uniform(2, 5):.1f}s" begin="{random.uniform(0, 3):.1f}s" repeatCount="indefinite"/>'
@@ -64,19 +64,19 @@ for i, ch in enumerate(msg):
     if ch == " ":
         continue
     x = mx0 + i * cw
-    color = "#a78bfa" if i < 2 else "#e6edf3"
+    color = "#79c0ff" if i < 2 else "#e6edf3"
     t = start + i * stagger
     for k in range(3):
         a, b = t + k * flash, t + (k + 1) * flash
         g = esc(random.choice(GLYPHS))
-        out.append(f'  <text x="{x:.1f}" y="{H/2 + 6.5}" class="m" fill="#8b74ff" opacity="0">{g}<animate attributeName="opacity" values="0;1;0" keyTimes="0;{a/CYCLE:.4f};{b/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></text>')
+        out.append(f'  <text x="{x:.1f}" y="{H/2 + 6.5}" class="m" fill="#3d8bff" opacity="0">{g}<animate attributeName="opacity" values="0;1;0" keyTimes="0;{a/CYCLE:.4f};{b/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></text>')
     real = t + 3 * flash
     out.append(f'  <text x="{x:.1f}" y="{H/2 + 6.5}" class="m" fill="{color}" opacity="0">{esc(ch)}<animate attributeName="opacity" values="0;1;0" keyTimes="0;{real/CYCLE:.4f};{hold_until/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></text>')
 
 # blinking cursor after the message
 cx = mx0 + len(msg) * cw - 2
 done = start + len(msg) * stagger + 3 * flash
-out.append(f'  <rect x="{cx:.1f}" y="{H/2 - 9}" width="9" height="18" fill="#a78bfa" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0;{done/CYCLE:.4f};{(done+0.5)/CYCLE:.4f};{(done+1)/CYCLE:.4f};{(done+1.5)/CYCLE:.4f};{(done+2)/CYCLE:.4f};{hold_until/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></rect>')
+out.append(f'  <rect x="{cx:.1f}" y="{H/2 - 9}" width="9" height="18" fill="#79c0ff" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0" keyTimes="0;{done/CYCLE:.4f};{(done+0.5)/CYCLE:.4f};{(done+1)/CYCLE:.4f};{(done+1.5)/CYCLE:.4f};{(done+2)/CYCLE:.4f};{hold_until/CYCLE:.4f}" calcMode="discrete" dur="{CYCLE}s" repeatCount="indefinite"/></rect>')
 out.append("</svg>")
 open(sys.argv[1], "w").write("\n".join(out) + "\n")
 print("written", sys.argv[1])
